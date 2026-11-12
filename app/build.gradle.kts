@@ -24,8 +24,8 @@ configure<ApplicationExtension> {
         applicationId = "com.tips.tipuous"
         minSdk = 32
         targetSdk = targetVersion
-        versionCode = 39
-        versionName = "2026.08.28"
+        versionCode = 40
+        versionName = "2026.11.12"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
