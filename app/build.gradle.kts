@@ -19,6 +19,7 @@ configure<ApplicationExtension> {
     namespace = "com.tips.tipuous"
 
     compileSdk = targetVersion
+    compileSdkMinor = 2
 
     defaultConfig {
         applicationId = "com.tips.tipuous"
