@@ -2,35 +2,35 @@
 activityCompose = "1.13.0"
 appcompat = "1.8.0"
 appUpdate = "2.1.0"
-composeBom = "2026.09.00"
+composeBom = "2026.12.00"
 constraintlayout = "2.2.2"
 core = "1.7.0"
 coreKtx = "1.19.1"
 espressoCore = "3.7.0"
-firebaseBom = "35.2.0"
+firebaseBom = "35.3.0"
 firebaseCrashlyticsGradle = "3.0.8"
 googleServices = "4.6.0"
-gradle = "9.5.1"
+gradle = "9.5.3"
 gridlayout = "1.1.0"
 junitJupiterApi = "6.1.3"
 junitJupiterEngine = "6.1.3"
 junitKtx = "1.3.0"
 junitExt = "1.7.0"
 junitPlatformLauncher = "6.1.3"
-kotlinGradlePlugin = "2.4.21"
-kotlinxSerializationJson = "1.12.0"
-ktlint = "14.2.0"
-ksp = "2.3.12"
+kotlin = "2.5.0"
+kotlinxSerializationJson = "1.13.0"
+ktlint = "15.0.1"
+ksp = "2.3.14"
 legacySupportV4 = "1.0.0"
 lifecycleExtensions = "2.2.0"
-lifecycleLivedataKtx = "2.11.0"
-lifecycleRuntimeCompose = "2.11.0"
-lifecycleViewmodelCompose = "2.11.0"
+lifecycleLivedataKtx = "2.11.1"
+lifecycleRuntimeCompose = "2.11.1"
+lifecycleViewmodelCompose = "2.11.1"
 material = "1.14.0"
-material3Android = "1.5.0-rc01"
+material3Android = "1.5.0"
 materialIconsExtended = "1.7.8"
-nav3Core = "1.2.1"
-lifecycleViewmodelNav3 = "2.11.0"
+nav3Core = "1.2.2"
+lifecycleViewmodelNav3 = "2.11.1"
 orchestrator = "1.6.1"
 perfPlugin = "2.0.2"
 roomCompiler = "2.8.5"
@@ -38,9 +38,9 @@ roomKtx = "2.8.5"
 roomRuntime = "2.8.5"
 runner = "1.7.0"
 textRecognition = "16.0.1"
-ui = "1.12.1"
-uiText = "1.12.1"
-uiTooling = "1.12.1"
+ui = "1.13.1"
+uiText = "1.13.1"
+uiTooling = "1.13.1"
 
 [libraries]
 activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
@@ -97,11 +97,11 @@ text-recognition = { module = "com.google.mlkit:text-recognition", version.ref =
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "gradle" }
-compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlinGradlePlugin" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 firebase-crashlytics = { id = "com.google.firebase.crashlytics", version.ref = "firebaseCrashlyticsGradle" }
 firebase-perf = { id = "com.google.firebase.firebase-perf", version.ref = "perfPlugin" }
 google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" }
-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlinGradlePlugin" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 ktlint = { id = "org.jlleitschuh.gradle.ktlint", version.ref = "ktlint" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
-kotlin-serializable = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlinGradlePlugin" }
+kotlin-serializable = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
